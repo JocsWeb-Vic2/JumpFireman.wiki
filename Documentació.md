@@ -21,6 +21,7 @@ Per els aspectes visuals del joc, hem utilitzat la imatge de la carretera per a 
 # Conclusions i problemes trobats
 
 Generalment sempre hi ha problemes al programar, alguns d'ells que hem trobat són:
+
 -Alhora de fer el Pause del joc, no aconsseguiem que al resumir el joc el camió avançes, en general hi havia bastants problemes perque un cop solucionat que el camió pares i llavors tornes a funcionar, sorgia el problema delas objectes que es seguien creant i s'acumulaven. AL final la solució va ser fer servir el "semàfor" int, per tant al pausar el posem a 0 i no es pot crear res. I sobretot el fet de crear una altre escena va ajudar.
 -Per altre banda, per cuadrar l'estil també hi havia alguna petita falla, ja que els "botons" són un div, i per a fer la caixa també fem un div per a ajuntar els botons. 
 
