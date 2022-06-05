@@ -27,7 +27,7 @@ Generalment sempre hi ha problemes al programar, alguns d'ells que hem trobat s�
 
 -Per evitar generar un mapa sencer d'una ciutat plena de cotxes, hem decidit implementar un fons amb moviment que fes la sensació de desplaçament. Aconseguir-ho ha sigut bastant difícil. Inicialment, només aconseguíem que una sola imatge es mogués de dalt a baix, ja que si anàvem generant instàncies del fons se sobreposaven amb les dels cotxes i a part, les imatges no coincidien entre elles. Finalment, hem torbat la solució utilitzant una imatge al doble de llarga que la pantalla. Cada cop que la imatge es desplaçava fins a certa altura, la tornàvem a la seva posició inicial.
 
--Per crear les instàncies dels cotxes, balles,... Hem tingut bastants problemes amb el mètode update. Sempre volíem crear una instància dins l'update, apareixien moltes de cop. Per solucionar-ho, hem fet servir mètodes recursius (es criden a ells mateixos al cap de cert temps) cridats per primer cop dins del create().
+-Per crear les instàncies dels cotxes, tanques,... Hem tingut bastants problemes amb el mètode update. Sempre volíem crear una instància dins l'update, apareixien moltes de cop. Per solucionar-ho, hem fet servir mètodes recursius (es criden a ells mateixos al cap de cert temps) cridats per primer cop dins del create().
 -També, la creació dels cotxes ha suposat una petita dificultat: aconseguir que apareguessin al carril corresponent amb la direcció corresponent al carril. Calia trobar les posicions (x) de cada carril i fent servir un parell de condicions (if) solucionar la direcció del cotxe i la velocitat.
 
 # Enllaç al GitHub Pages 
